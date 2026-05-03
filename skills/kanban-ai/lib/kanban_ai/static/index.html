@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanban Viewer</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>Kanban</h1>
+  <div class="filters">
+    <fieldset class="status-filter">
+      <legend>Status</legend>
+      <label><input type="checkbox" data-status="backlog" checked> backlog</label>
+      <label><input type="checkbox" data-status="todo" checked> todo</label>
+      <label><input type="checkbox" data-status="doing" checked> doing</label>
+      <label><input type="checkbox" data-status="done" checked> done</label>
+    </fieldset>
+    <label>Tag <select id="tag-filter"><option value="">all</option></select></label>
+    <label>Assignee <select id="assignee-filter"><option value="">all</option></select></label>
+    <label><input type="checkbox" id="priority-filter"> High only</label>
+    <label><input type="checkbox" id="blocked-filter"> Blocked only</label>
+    <input type="search" id="q" placeholder="Search title + body...">
+    <span id="live" class="live disconnected" title="SSE connection">Disconnected</span>
+  </div>
+</header>
+<main>
+  <section class="board">
+    <div class="column" data-status="backlog"><h2>backlog <span class="count" data-count></span></h2><div class="cards"></div></div>
+    <div class="column" data-status="todo"><h2>todo <span class="count" data-count></span></h2><div class="cards"></div></div>
+    <div class="column" data-status="doing"><h2>doing <span class="count" data-count></span></h2><div class="cards"></div></div>
+    <div class="column" data-status="done"><h2>done <span class="count" data-count></span></h2><div class="cards"></div></div>
+  </section>
+</main>
+<aside id="panel" class="panel hidden">
+  <button class="close" id="panel-close" aria-label="Close">&times;</button>
+  <h2 id="panel-title"></h2>
+  <div id="panel-meta" class="meta"></div>
+  <pre id="panel-body"></pre>
+</aside>
+<script src="/static/app.js"></script>
+</body>
+</html>

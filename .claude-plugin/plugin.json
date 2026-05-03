@@ -1,0 +1,11 @@
+{
+  "name": "kanban-ai",
+  "description": "Agile-for-AI kanban board with planning, hierarchy (epic/story/task), story splitting, INVEST/DoR/DoD lint, cycle-time stats, and five role subagents (Product Owner, Architect, Implementer, Reviewer, Coordinator) for multi-agent coordination. File-based, stdlib Python only.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Justin Silver"
+  },
+  "repository": "https://github.com/doublesharp/kanban-ai-skill",
+  "license": "Apache-2.0",
+  "keywords": ["kanban", "agile", "scrum", "planning", "story-splitting", "multi-agent", "claude-code", "subagents"]
+}
